@@ -1,0 +1,6 @@
+# Generados al compilar (los ejecutables van en "Releases" de GitHub, no en el repo)
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
